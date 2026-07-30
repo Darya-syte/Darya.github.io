@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+    body {
+        background-color: lightblue;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 50px;
+    }
+    button {
+        background-color: green;
+        color: white;
+        padding: 15px 30px;
+        border: none;
+        font-size: 20px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: darkgreen;
+    }
+</style>
+</head>
+<body>
+    <h1>Привет, мир!</h1>
+    <p>Я сделал этот сайт сам!</p>
+    <button id="myButton">Нажми на меня</button>
+<script>
+    // Находим нашу кнопку по её имени (id)
+    let button = document.getElementById('myButton');
+    
+    // Говорим: "Когда по кнопке кликнут, сделай то-то"
+    button.addEventListener('click', function() {
+        alert('Ура! Кнопка работает!');
+    });
+</script>
+</body>
+</html>
